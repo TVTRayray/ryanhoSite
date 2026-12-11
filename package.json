@@ -11,7 +11,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "npm run build && sudo rsync -a --delete dist/ /var/www/agent-notes/",
-    "figures": "node figures/specflow-line/build.mjs",
+    "figures": "node figures/specflow-line/build.mjs && node figures/specflow-pipeline/build.mjs",
     "build:bagua": "npm --prefix apps/bagua ci --no-audit --no-fund --loglevel=error && npm --prefix apps/bagua run build -- --outDir ../../dist/bagua --emptyOutDir --logLevel warn"
   },
   "dependencies": {
